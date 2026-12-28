@@ -1,2 +1,8 @@
 # whiskerworks-vet-booking-sdk
-WhiskerWorks vet sdk: part of the cat-commerce platform
+
+Owns the **vet** domain of WhiskerWorks.
+
+## Run
+```bash
+npm ci && npm run dev
+```
